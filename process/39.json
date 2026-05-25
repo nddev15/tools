@@ -1,0 +1,38 @@
+﻿{
+  "id": "39",
+  "name": "Instagram: Bullying",
+  "description": "Report bắt nạt / quấy rối. Nạn nhân theo tùy chọn Quan hệ. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.posting_content"
+    },
+    {
+      "$ref": "ig.opt.bullying"
+    },
+    {
+      "$ref": "ig.opt.bully_harass"
+    },
+    {
+      "$ref": "ig.opt.bully_target"
+    },
+    {
+      "$ref": "ig.opt.no"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

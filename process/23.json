@@ -1,0 +1,208 @@
+﻿{
+  "id": "23",
+  "name": "POST: Scam & Thông tin sai",
+  "description": "Report bài post / bài đăng trong group: lừa đảo, spam, thông tin sai, giả mạo doanh nghiệp. ⚠️ Facebook phải dùng ngôn ngữ English",
+  "target": "post",
+  "group": "Post",
+  "steps": [
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.spam"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.sharing_false_information"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.pretending_to_be_business"
+    },
+    {
+      "$ref": "search.lookup_facebook"
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+﻿{
+  "id": "13",
+  "name": "PAGE: An toàn & Lạm dụng",
+  "description": "Report fanpage quấy rối trẻ em, buôn người, lạm dụng",
+  "target": "page",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.problem_involving_someone_under_18"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_or_harassment"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.problem_involving_someone_under_18"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.seems_like_sexual_exploitation"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_harassment_or_abuse"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_or_harassment"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_harassment_or_abuse"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.physical_abuse"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.self_harm.suicide_or_self_harm"
+    },
+    {
+      "$ref": "draft.self_harm.suicide_or_self_injury"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ],
+  "group": "Page"
+}

@@ -1,0 +1,32 @@
+﻿{
+  "id": "35",
+  "name": "Instagram: Nudity",
+  "description": "Report tài khoản đăng nội dung khỏa thân / tình dục. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.posting_content"
+    },
+    {
+      "$ref": "ig.opt.nudity"
+    },
+    {
+      "$ref": "ig.opt.nudity"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

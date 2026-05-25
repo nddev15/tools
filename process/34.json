@@ -1,0 +1,29 @@
+﻿{
+  "id": "34",
+  "name": "Instagram: Spam",
+  "description": "Report tài khoản spam. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.posting_content"
+    },
+    {
+      "$ref": "ig.opt.spam"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

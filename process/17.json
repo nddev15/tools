@@ -1,0 +1,777 @@
+﻿{
+  "id": "17",
+  "name": "PAGE: 🔥 Tất cả loại report",
+  "description": "Chạy toàn bộ các loại report cho Page",
+  "target": "page",
+  "group": "Page",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.spam"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.sharing_false_information"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.nudity_or_sexual_activity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.seems_like_prostitution"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.seems_like_sexual_exploitation"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.promoting_hate"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.credible_threat_to_safety"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.seems_like_terrorism"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.calling_for_violence"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs.other_drugs"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.weapons"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.gambling"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.problem_involving_someone_under_18"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_or_harassment"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.problem_involving_someone_under_18"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.seems_like_human_trafficking"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_harassment_or_abuse"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_or_harassment"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.bullying_harassment_or_abuse"
+    },
+    {
+      "$ref": "draft.safety_and_abuse.physical_abuse"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.self_harm.suicide_or_self_harm"
+    },
+    {
+      "$ref": "draft.self_harm.suicide_or_self_injury"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.other_reasons.intellectual_property"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "profile.subreason.a_business"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.a_celebrity_or_public_figure"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    }
+  ]
+}

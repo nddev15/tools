@@ -1,0 +1,354 @@
+﻿{
+  "id": "22",
+  "name": "GROUP: 🔥 Tất cả loại report",
+  "description": "Chạy toàn bộ các loại report cho Group",
+  "target": "group",
+  "group": "Group",
+  "steps": [
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation.fraud_or_scam"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation.financial_identity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.spam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.false_information"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.nudity_sexual"
+    },
+    {
+      "$ref": "group.reason.nudity_sexual.adult_nudity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.violence_hate"
+    },
+    {
+      "$ref": "group.reason.violence_hate.credible_threat"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.bullying_or_unwanted_contact"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.i_dont_know_them"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.under_18_yes"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury.suicide_or_self_injury"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury.under_18_yes"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.restricted_items"
+    },
+    {
+      "$ref": "group.reason.restricted_items.drugs"
+    },
+    {
+      "$ref": "group.reason.restricted_items.drugs.other_drugs"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

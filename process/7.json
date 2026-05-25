@@ -1,0 +1,285 @@
+﻿{
+  "id": "7",
+  "name": "PROFILE: Hàng cấm + Lừa đảo",
+  "description": "Report profile bán hàng cấm và lừa đảo - nhiều loại",
+  "target": "profile",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs.other_drugs"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.weapons"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.alcohol"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.gambling"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.spam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.sharing_false_information"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ],
+  "group": "Profile"
+}

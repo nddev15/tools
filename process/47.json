@@ -1,0 +1,134 @@
+﻿{
+  "id": "47",
+  "name": "TikTok: Dame All (6 lý do)",
+  "description": "Dame tất cả 6 lý do TikTok liên tiếp. Flow 42 cần điền tên người nổi tiếng vào ô 'Link fake'. Mở trang profile cần dame trước khi chạy.",
+  "group": "TikTok",
+  "steps": [
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.pretending"
+    },
+    {
+      "$ref": "tt.pretending.me"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    },
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.pretending"
+    },
+    {
+      "$ref": "tt.pretending.celebrity"
+    },
+    {
+      "$ref": "tt.search_input"
+    },
+    {
+      "$ref": "tt.search_pick_first"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    },
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.underage"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    },
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.profile_info"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    },
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.other"
+    },
+    {
+      "$ref": "tt.violence"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    },
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.other"
+    },
+    {
+      "$ref": "tt.nudity"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    }
+  ]
+}

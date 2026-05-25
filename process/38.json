@@ -1,0 +1,29 @@
+﻿{
+  "id": "38",
+  "name": "Instagram: False Information",
+  "description": "Report tài khoản đăng thông tin sai. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.posting_content"
+    },
+    {
+      "$ref": "ig.opt.false_info"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

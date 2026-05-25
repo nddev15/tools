@@ -1,0 +1,132 @@
+﻿{
+  "id": "18",
+  "name": "GROUP: Scam & Thông tin sai",
+  "description": "Report group lừa đảo, spam, thông tin sai",
+  "target": "group",
+  "group": "Group",
+  "steps": [
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation.fraud_or_scam"
+    },
+    {
+      "$ref": "group.reason.scam_impersonation.financial_identity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.spam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.false_information"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

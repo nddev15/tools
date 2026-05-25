@@ -1,0 +1,56 @@
+﻿{
+  "id": "33",
+  "name": "Instagram: Tổng lực Giả mạo",
+  "description": "Giả mạo (Me) + Giả mạo người nổi tiếng trong 1 lần chạy. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.pretending_to_be"
+    },
+    {
+      "$ref": "ig.pretending.me"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    },
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.pretending_to_be"
+    },
+    {
+      "$ref": "ig.pretending.celebrity"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.search_input"
+    },
+    {
+      "$ref": "ig.search_pick"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

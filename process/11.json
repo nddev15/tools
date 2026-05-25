@@ -1,0 +1,135 @@
+﻿{
+  "id": "11",
+  "name": "PAGE: Scam & Thông tin sai",
+  "description": "Report fanpage lừa đảo, spam, thông tin sai",
+  "target": "page",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.spam"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.sharing_false_information"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 4000
+      },
+      "wwwfb": {
+        "timeout": 4000
+      }
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.spam"
+    },
+    {
+      "$ref": "tool.done"
+    }
+  ],
+  "group": "Page"
+}

@@ -1,0 +1,102 @@
+﻿{
+  "id": "21",
+  "name": "GROUP: Quấy rối & Tự hại",
+  "description": "Report group quấy rối, bắt nạt, tự hại và tự tử",
+  "target": "group",
+  "group": "Group",
+  "steps": [
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.bullying_or_unwanted_contact"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.i_dont_know_them"
+    },
+    {
+      "$ref": "group.reason.bullying_harassment.under_18_yes"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury.suicide_or_self_injury"
+    },
+    {
+      "$ref": "group.reason.suicide_self_injury.under_18_yes"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

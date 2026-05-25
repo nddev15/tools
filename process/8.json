@@ -1,0 +1,165 @@
+﻿{
+  "id": "8",
+  "name": "PROFILE: Nội dung người lớn",
+  "description": "Report profile đăng nội dung người lớn / tình dục",
+  "target": "profile",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.nudity_or_sexual_activity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.seems_like_prostitution"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.seems_like_sexual_exploitation"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.threatening_to_share_my_nude_images"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ],
+  "group": "Profile"
+}

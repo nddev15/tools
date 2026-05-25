@@ -1,0 +1,135 @@
+﻿{
+  "id": "2",
+  "name": "PROFILE: Mạo danh (dùng link fake nhập)",
+  "description": "Fake profile business/celebrity/không có thật, tìm kiếm bằng link fake do user nhập. Kèm report lừa đảo.",
+  "target": "profile",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "tool.report_profile"
+    },
+    {
+      "$ref": "tool.about_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.fake_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.a_business"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.submit"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "tool.report_profile"
+    },
+    {
+      "$ref": "tool.about_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.fake_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.a_celebrity_or_public_figure"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.submit"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "tool.report_profile"
+    },
+    {
+      "$ref": "tool.about_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.fake_profile"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.theyre_not_a_real_person"
+    },
+    {
+      "$ref": "tool.submit"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.done"
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "tool.report_profile"
+    },
+    {
+      "$ref": "tool.about_profile"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.scam_fraud_or_false_information"
+    },
+    {
+      "$ref": "draft.scam_and_false_info.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit"
+    },
+    {
+      "$ref": "tool.next"
+    },
+    {
+      "$ref": "tool.done"
+    }
+  ],
+  "group": "Profile"
+}

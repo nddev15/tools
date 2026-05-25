@@ -1,0 +1,29 @@
+﻿{
+  "id": "46",
+  "name": "TikTok: Hình ảnh khỏa thân",
+  "description": "Report tài khoản TikTok đăng nội dung khỏa thân / tình dục. Mở trang cá nhân cần report trước khi chạy.",
+  "group": "TikTok",
+  "steps": [
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.other"
+    },
+    {
+      "$ref": "tt.nudity"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    }
+  ]
+}

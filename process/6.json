@@ -1,0 +1,261 @@
+﻿{
+  "id": "6",
+  "name": "PAGE: Fake page nâng cấp",
+  "description": "Report fanpage giả mạo - nhiều lần (business + celebrity)",
+  "target": "page",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "profile.subreason.a_business"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "profile.subreason.a_business"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "draft.fake_profile_targets.a_celebrity_or_public_figure"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "page.reason.fake_page"
+    },
+    {
+      "$ref": "profile.subreason.a_business"
+    },
+    {
+      "$ref": "search.lookup_facebook",
+      "mfb": {
+        "inputValue": ""
+      },
+      "wwwfb": {
+        "inputValue": ""
+      }
+    },
+    {
+      "$ref": "search.pick_result"
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "platforms": [
+        "wwwfb"
+      ],
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ],
+  "group": "Page"
+}

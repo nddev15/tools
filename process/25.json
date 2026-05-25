@@ -1,0 +1,205 @@
+﻿{
+  "id": "25",
+  "name": "POST: Hàng cấm & Nội dung người lớn",
+  "description": "Report bài post / bài đăng trong group: hàng cấm (drugs, weapons, alcohol), nội dung người lớn. ⚠️ Facebook phải dùng ngôn ngữ English",
+  "target": "post",
+  "group": "Post",
+  "steps": [
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs"
+    },
+    {
+      "$ref": "draft.restricted_items.drugs.other_drugs"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.weapons"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.restricted_items.selling_or_promoting_restricted_items"
+    },
+    {
+      "$ref": "draft.restricted_items.alcohol"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "post.undo"
+    },
+    {
+      "$ref": "post.see_options"
+    },
+    {
+      "$ref": "post.report_post"
+    },
+    {
+      "$ref": "draft.adult_content.adult_content"
+    },
+    {
+      "$ref": "draft.adult_content.nudity_or_sexual_activity"
+    },
+    {
+      "$ref": "tool.done_quick"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 800,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      },
+      "wwwfb": {
+        "timeout": 600,
+        "maxClickRetries": 0
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

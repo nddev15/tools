@@ -1,0 +1,26 @@
+﻿{
+  "id": "40",
+  "name": "Instagram: Dưới tuổi tối thiểu",
+  "description": "Report tài khoản dưới tuổi tối thiểu. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.minimum_age"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

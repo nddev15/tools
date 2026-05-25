@@ -1,0 +1,26 @@
+﻿{
+  "id": "43",
+  "name": "TikTok: Dưới 13 tuổi",
+  "description": "Report tài khoản TikTok nghi ngờ chủ nhân dưới 13 tuổi. Mở trang cá nhân của tài khoản cần report trước khi chạy.",
+  "group": "TikTok",
+  "steps": [
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.underage"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    }
+  ]
+}

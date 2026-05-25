@@ -1,0 +1,35 @@
+﻿{
+  "id": "32",
+  "name": "Instagram: Giả mạo người nổi tiếng",
+  "description": "Report tài khoản Instagram giả mạo người nổi tiếng / KOL. ⚠️ Instagram phải dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.pretending_to_be"
+    },
+    {
+      "$ref": "ig.pretending.celebrity"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.search_input"
+    },
+    {
+      "$ref": "ig.search_pick"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

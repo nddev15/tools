@@ -1,0 +1,17 @@
+﻿{
+  "id": "42",
+  "name": "TikTok: Giả mạo người nổi tiếng",
+  "description": "Report tài khoản TikTok đang giả mạo người nổi tiếng / KOL. Điền tên tài khoản bị giả mạo vào ô 'Link fake'. Mở trang cá nhân cần report trước khi chạy.",
+  "group": "TikTok",
+  "steps": [
+    { "$ref": "tt.see_options" },
+    { "$ref": "tt.report" },
+    { "$ref": "tt.report_account" },
+    { "$ref": "tt.pretending" },
+    { "$ref": "tt.pretending.celebrity" },
+    { "$ref": "tt.search_input" },
+    { "$ref": "tt.search_pick_first" },
+    { "$ref": "tt.submit" },
+    { "$ref": "tt.done" }
+  ]
+}

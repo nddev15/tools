@@ -1,0 +1,26 @@
+﻿{
+  "id": "44",
+  "name": "TikTok: Thông tin hồ sơ",
+  "description": "Report tài khoản TikTok có tên hoặc ảnh đại diện không phù hợp. Mở trang cá nhân cần report trước khi chạy.",
+  "group": "TikTok",
+  "steps": [
+    {
+      "$ref": "tt.see_options"
+    },
+    {
+      "$ref": "tt.report"
+    },
+    {
+      "$ref": "tt.report_account"
+    },
+    {
+      "$ref": "tt.profile_info"
+    },
+    {
+      "$ref": "tt.submit"
+    },
+    {
+      "$ref": "tt.done"
+    }
+  ]
+}

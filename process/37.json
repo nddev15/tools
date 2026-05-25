@@ -1,0 +1,29 @@
+﻿{
+  "id": "37",
+  "name": "Instagram: Violence / Hate",
+  "description": "Report tài khoản bạo lực, thù ghét, bóc lột. ⚠️ Dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.posting_content"
+    },
+    {
+      "$ref": "ig.opt.violence"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}

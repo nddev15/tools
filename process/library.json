@@ -1,0 +1,1395 @@
+﻿{
+  "profile.see_options": {
+    "mfb": {
+      "ariaLabel": "See options"
+    },
+    "wwwfb": {
+      "selector": "div[aria-label='Profile settings see more options']",
+      "forceButtonClick": true,
+      "verifySelector": "div[role='menu']"
+    }
+  },
+  "profile.report_profile": {
+    "mfb": {
+      "ariaLabel": "Report profile"
+    },
+    "wwwfb": {
+      "text": "Report profile",
+      "maxClickRetries": 5
+    }
+  },
+  "profile.about_profile": {
+    "mfb": {
+      "ariaLabel": "Something about this profile",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this profile",
+      "maxClickRetries": 5,
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "profile.reason.scam_false_info": {
+    "mfb": {
+      "ariaLabel": "Scam, fraud or false information"
+    },
+    "wwwfb": {
+      "text": "Scam, fraud or false information"
+    }
+  },
+  "profile.reason.fake_profile": {
+    "mfb": {
+      "ariaLabel": "Fake profile"
+    },
+    "wwwfb": {
+      "text": "Fake profile"
+    }
+  },
+  "profile.reason.selling_restricted_items": {
+    "mfb": {
+      "ariaLabel": "Selling or promoting restricted items"
+    },
+    "wwwfb": {
+      "text": "Selling or promoting restricted items"
+    }
+  },
+  "profile.subreason.fraud_or_scam": {
+    "mfb": {
+      "ariaLabel": "Fraud or scam"
+    },
+    "wwwfb": {
+      "text": "Fraud or scam"
+    }
+  },
+  "profile.subreason.a_business": {
+    "mfb": {
+      "ariaLabel": "A business"
+    },
+    "wwwfb": {
+      "text": "A business"
+    }
+  },
+  "profile.subreason.alcohol": {
+    "mfb": {
+      "ariaLabel": "Alcohol"
+    },
+    "wwwfb": {
+      "text": "Alcohol"
+    }
+  },
+  "page.report_page": {
+    "mfb": {
+      "ariaLabel": "Report Page"
+    },
+    "wwwfb": {
+      "text": "Report Page",
+      "maxClickRetries": 5
+    }
+  },
+  "profile.report_fanpage": {
+    "mfb": {
+      "ariaLabel": "Report Page"
+    },
+    "wwwfb": {
+      "text": "Report Page",
+      "maxClickRetries": 5
+    }
+  },
+  "page.about_page": {
+    "mfb": {
+      "ariaLabel": "Something about this page",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this Page",
+      "clickParentSelector": "div[role='button']",
+      "maxClickRetries": 5,
+      "verifyText": "Fake Page",
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "profile.about_fanpage": {
+    "mfb": {
+      "ariaLabel": "Something about this page",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this Page",
+      "clickParentSelector": "div[role='button']",
+      "maxClickRetries": 5,
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "page.reason.fake_page": {
+    "mfb": {
+      "ariaLabel": "Fake Page"
+    },
+    "wwwfb": {
+      "text": "Fake Page"
+    }
+  },
+  "search.lookup_facebook": {
+    "mfb": {
+      "repeat": 1,
+      "waitAfter": 1500,
+      "ariaLabel": "Search on Facebook",
+      "inputValue": "",
+      "timeout": 5000,
+      "postMessage": {
+        "type": "REAL_ESC"
+      }
+    },
+    "wwwfb": {
+      "ariaLabel": "Facebook Page name or URL",
+      "inputValue": "",
+      "timeout": 5000,
+      "pressEnter": false
+    }
+  },
+  "search.pick_result": {
+    "mfb": {
+      "selector": "div[data-mcomponent='ImageArea']",
+      "timeout": 5000,
+      "postMessage": {
+        "type": "REAL_ESC"
+      }
+    },
+    "wwwfb": {
+      "selector": "li[role='option'][id]",
+      "specialClick": "searchResult"
+    }
+  },
+  "tool.see_options": {
+    "mfb": {
+      "ariaLabel": "See options"
+    },
+    "wwwfb": {
+      "selector": "div[aria-label='Profile settings see more options']",
+      "forceButtonClick": true,
+      "verifySelector": "div[role='menu']"
+    }
+  },
+  "tool.report_profile": {
+    "mfb": {
+      "ariaLabel": "Report profile"
+    },
+    "wwwfb": {
+      "text": "Report profile",
+      "maxClickRetries": 5
+    }
+  },
+  "tool.about_profile": {
+    "mfb": {
+      "ariaLabel": "Something about this profile",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this profile",
+      "maxClickRetries": 5,
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "tool.about_fanpage": {
+    "mfb": {
+      "ariaLabel": "Something about this page",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this Page",
+      "clickParentSelector": "div[role='button']",
+      "maxClickRetries": 5,
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "tool.report_fanpage": {
+    "mfb": {
+      "ariaLabel": "Report Page"
+    },
+    "wwwfb": {
+      "text": "Report Page",
+      "maxClickRetries": 5
+    }
+  },
+  "tool.done_quick": {
+    "mfb": {
+      "ariaLabel": "Done",
+      "optional": true,
+      "timeout": 1000,
+      "retries": 1,
+      "maxClickRetries": 0
+    },
+    "wwwfb": {
+      "text": "Done",
+      "optional": true,
+      "timeout": 1000,
+      "retries": 1,
+      "maxClickRetries": 0
+    }
+  },
+  "tool.submit": {
+    "mfb": {
+      "ariaLabel": "Submit",
+      "optional": true,
+      "timeout": 800,
+      "retries": 1,
+      "maxClickRetries": 0
+    },
+    "wwwfb": {
+      "text": "Submit",
+      "optional": true,
+      "timeout": 800,
+      "retries": 1,
+      "maxClickRetries": 0
+    }
+  },
+  "tool.next": {
+    "mfb": {
+      "ariaLabel": "Next",
+      "optional": true,
+      "timeout": 600,
+      "retries": 1,
+      "maxClickRetries": 0
+    },
+    "wwwfb": {
+      "text": "Next",
+      "optional": true,
+      "timeout": 600,
+      "retries": 1,
+      "maxClickRetries": 0
+    }
+  },
+  "tool.done": {
+    "mfb": {
+      "ariaLabel": "Done",
+      "optional": true,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Done",
+      "optional": true,
+      "timeout": 8000
+    }
+  },
+  "draft.safety_and_abuse.problem_involving_someone_under_18": {
+    "mfb": {
+      "ariaLabel": "Problem involving someone under 18"
+    },
+    "wwwfb": {
+      "text": "Problem involving someone under 18"
+    }
+  },
+  "draft.safety_and_abuse.threatening_to_share_my_nude_images": {
+    "mfb": {
+      "ariaLabel": "Threatening to share my nude images"
+    },
+    "wwwfb": {
+      "text": "Threatening to share my nude images"
+    }
+  },
+  "draft.safety_and_abuse.seems_like_sexual_exploitation": {
+    "mfb": {
+      "ariaLabel": "Seems like sexual exploitation"
+    },
+    "wwwfb": {
+      "text": "Seems like sexual exploitation"
+    }
+  },
+  "draft.safety_and_abuse.sharing_someones_nude_images": {
+    "mfb": {
+      "ariaLabel": "Sharing someone’s nude images"
+    },
+    "wwwfb": {
+      "text": "Sharing someone’s nude images"
+    }
+  },
+  "draft.safety_and_abuse.bullying_or_harassment": {
+    "mfb": {
+      "ariaLabel": "Bullying or harassment"
+    },
+    "wwwfb": {
+      "text": "Bullying or harassment"
+    }
+  },
+  "draft.safety_and_abuse.bullying_harassment_or_abuse": {
+    "mfb": {
+      "ariaLabel": "Bullying, harassment or abuse"
+    },
+    "wwwfb": {
+      "text": "Bullying, harassment or abuse"
+    }
+  },
+  "draft.safety_and_abuse.physical_abuse": {
+    "mfb": {
+      "ariaLabel": "Physical abuse"
+    },
+    "wwwfb": {
+      "text": "Physical abuse"
+    }
+  },
+  "draft.safety_and_abuse.seems_like_human_trafficking": {
+    "mfb": {
+      "ariaLabel": "Seems like human trafficking"
+    },
+    "wwwfb": {
+      "text": "Seems like human trafficking"
+    }
+  },
+  "draft.self_harm.suicide_or_self_harm": {
+    "mfb": {
+      "ariaLabel": "Suicide or self-harm"
+    },
+    "wwwfb": {
+      "text": "Suicide or self-harm"
+    }
+  },
+  "draft.self_harm.suicide_or_self_injury": {
+    "mfb": {
+      "ariaLabel": "Suicide or self-injury"
+    },
+    "wwwfb": {
+      "text": "Suicide or self-injury"
+    }
+  },
+  "draft.violence_hate.a_specific_post": {
+    "mfb": {
+      "ariaLabel": "A specific post"
+    },
+    "wwwfb": {
+      "text": "A specific post"
+    }
+  },
+  "draft.violence_hate.violent_hateful_or_disturbing_content": {
+    "mfb": {
+      "ariaLabel": "Violent, hateful or disturbing content"
+    },
+    "wwwfb": {
+      "text": "Violent, hateful or disturbing content"
+    }
+  },
+  "draft.violence_hate.credible_threat_to_safety": {
+    "mfb": {
+      "ariaLabel": "Credible threat to safety"
+    },
+    "wwwfb": {
+      "text": "Credible threat to safety"
+    }
+  },
+  "draft.violence_hate.seems_like_terrorism": {
+    "mfb": {
+      "ariaLabel": "Seems like terrorism"
+    },
+    "wwwfb": {
+      "text": "Seems like terrorism"
+    }
+  },
+  "draft.violence_hate.calling_for_violence": {
+    "mfb": {
+      "ariaLabel": "Calling for violence"
+    },
+    "wwwfb": {
+      "text": "Calling for violence"
+    }
+  },
+  "draft.violence_hate.seems_like_organized_crime": {
+    "mfb": {
+      "ariaLabel": "Seems like organized crime"
+    },
+    "wwwfb": {
+      "text": "Seems like organized crime"
+    }
+  },
+  "draft.violence_hate.promoting_hate": {
+    "mfb": {
+      "ariaLabel": "Promoting hate"
+    },
+    "wwwfb": {
+      "text": "Promoting hate"
+    }
+  },
+  "draft.violence_hate.it_represents_an_organized_hate_group": {
+    "mfb": {
+      "ariaLabel": "It represents an organized hate group"
+    },
+    "wwwfb": {
+      "text": "It represents an organized hate group"
+    }
+  },
+  "draft.violence_hate.posting_hateful_speech": {
+    "mfb": {
+      "ariaLabel": "Posting hateful speech"
+    },
+    "wwwfb": {
+      "text": "Posting hateful speech"
+    }
+  },
+  "draft.violence_hate.showing_violence_death_or_severe_injury": {
+    "mfb": {
+      "ariaLabel": "Showing violence, death or severe injury"
+    },
+    "wwwfb": {
+      "text": "Showing violence, death or severe injury"
+    }
+  },
+  "draft.violence_hate.animal_abuse": {
+    "mfb": {
+      "ariaLabel": "Animal abuse"
+    },
+    "wwwfb": {
+      "text": "Animal abuse"
+    }
+  },
+  "draft.restricted_items.selling_or_promoting_restricted_items": {
+    "mfb": {
+      "ariaLabel": "Selling or promoting restricted items"
+    },
+    "wwwfb": {
+      "text": "Selling or promoting restricted items"
+    }
+  },
+  "draft.restricted_items.drugs": {
+    "mfb": {
+      "ariaLabel": "Drugs"
+    },
+    "wwwfb": {
+      "text": "Drugs"
+    }
+  },
+  "draft.restricted_items.drugs.other_drugs": {
+    "mfb": {
+      "ariaLabel": "Other drugs"
+    },
+    "wwwfb": {
+      "text": "Other drugs"
+    }
+  },
+  "draft.restricted_items.drugs.highly_addictive": {
+    "mfb": {
+      "ariaLabel": "Highly addictive drugs like cocaine, heroin or fentanyl"
+    },
+    "wwwfb": {
+      "text": "Highly addictive drugs like cocaine, heroin or fentanyl"
+    }
+  },
+  "draft.restricted_items.weapons": {
+    "mfb": {
+      "ariaLabel": "Weapons"
+    },
+    "wwwfb": {
+      "text": "Weapons"
+    }
+  },
+  "draft.restricted_items.animals": {
+    "mfb": {
+      "ariaLabel": "Animals"
+    },
+    "wwwfb": {
+      "text": "Animals"
+    }
+  },
+  "draft.restricted_items.gambling": {
+    "mfb": {
+      "ariaLabel": "Gambling"
+    },
+    "wwwfb": {
+      "text": "Gambling"
+    }
+  },
+  "draft.restricted_items.alcohol": {
+    "mfb": {
+      "ariaLabel": "Alcohol"
+    },
+    "wwwfb": {
+      "text": "Alcohol"
+    }
+  },
+  "draft.restricted_items.tobacco": {
+    "mfb": {
+      "ariaLabel": "Tobacco"
+    },
+    "wwwfb": {
+      "text": "Tobacco"
+    }
+  },
+  "draft.adult_content.adult_content": {
+    "mfb": {
+      "ariaLabel": "Adult content"
+    },
+    "wwwfb": {
+      "text": "Adult content"
+    }
+  },
+  "draft.adult_content.threatening_to_share_my_nude_images": {
+    "mfb": {
+      "ariaLabel": "Threatening to share my nude images"
+    },
+    "wwwfb": {
+      "text": "Threatening to share my nude images"
+    }
+  },
+  "draft.adult_content.seems_like_prostitution": {
+    "mfb": {
+      "ariaLabel": "Seems like prostitution"
+    },
+    "wwwfb": {
+      "text": "Seems like prostitution"
+    }
+  },
+  "draft.adult_content.my_nude_images_have_been_shared": {
+    "mfb": {
+      "ariaLabel": "My nude images have been shared"
+    },
+    "wwwfb": {
+      "text": "My nude images have been shared"
+    }
+  },
+  "draft.adult_content.seems_like_sexual_exploitation": {
+    "mfb": {
+      "ariaLabel": "Seems like sexual exploitation"
+    },
+    "wwwfb": {
+      "text": "Seems like sexual exploitation"
+    }
+  },
+  "draft.adult_content.nudity_or_sexual_activity": {
+    "mfb": {
+      "ariaLabel": "Nudity or sexual activity"
+    },
+    "wwwfb": {
+      "text": "Nudity or sexual activity"
+    }
+  },
+  "draft.scam_and_false_info.scam_fraud_or_false_information": {
+    "mfb": {
+      "ariaLabel": "Scam, fraud or false information"
+    },
+    "wwwfb": {
+      "text": "Scam, fraud or false information"
+    }
+  },
+  "draft.scam_and_false_info.fraud_or_scam": {
+    "mfb": {
+      "ariaLabel": "Fraud or scam"
+    },
+    "wwwfb": {
+      "text": "Fraud or scam"
+    }
+  },
+  "draft.scam_and_false_info.sharing_false_information": {
+    "mfb": {
+      "ariaLabel": "Sharing false information"
+    },
+    "wwwfb": {
+      "text": "Sharing false information"
+    }
+  },
+  "draft.scam_and_false_info.spam": {
+    "mfb": {
+      "ariaLabel": "Spam"
+    },
+    "wwwfb": {
+      "text": "Spam"
+    }
+  },
+  "draft.fake_profile_targets.fake_profile": {
+    "mfb": {
+      "ariaLabel": "Fake profile"
+    },
+    "wwwfb": {
+      "text": "Fake profile"
+    }
+  },
+  "draft.fake_profile_targets.me": {
+    "mfb": {
+      "ariaLabel": "Me"
+    },
+    "wwwfb": {
+      "text": "Me"
+    }
+  },
+  "draft.fake_profile_targets.a_friend": {
+    "mfb": {
+      "ariaLabel": "A friend"
+    },
+    "wwwfb": {
+      "text": "A friend"
+    }
+  },
+  "draft.fake_profile_targets.a_celebrity_or_public_figure": {
+    "mfb": {
+      "ariaLabel": "A celebrity or public figure"
+    },
+    "wwwfb": {
+      "text": "A celebrity or public figure"
+    }
+  },
+  "draft.fake_profile_targets.a_business": {
+    "mfb": {
+      "ariaLabel": "A business"
+    },
+    "wwwfb": {
+      "text": "A business"
+    }
+  },
+  "draft.fake_profile_targets.theyre_not_a_real_person": {
+    "mfb": {
+      "ariaLabel": "They’re not a real person"
+    },
+    "wwwfb": {
+      "text": "They’re not a real person"
+    }
+  },
+  "draft.other_reasons.intellectual_property": {
+    "mfb": {
+      "ariaLabel": "Intellectual property"
+    },
+    "wwwfb": {
+      "text": "Intellectual property"
+    }
+  },
+  "draft.other_reasons.something_else": {
+    "mfb": {
+      "ariaLabel": "Something else"
+    },
+    "wwwfb": {
+      "text": "Something else"
+    }
+  },
+  "group.see_options": {
+    "mfb": {
+      "ariaLabel": "See options",
+      "optional": false,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "selector": "div[aria-label='More'][aria-haspopup='dialog']",
+      "forceButtonClick": true,
+      "verifySelector": "div[role='menu']",
+      "timeout": 8000
+    }
+  },
+  "group.report_group": {
+    "mfb": {
+      "ariaLabel": "Report group",
+      "optional": false,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Report group",
+      "maxClickRetries": 5,
+      "timeout": 8000
+    }
+  },
+  "group.about_group": {
+    "mfb": {
+      "ariaLabel": "Something about this group",
+      "optional": true,
+      "timeout": 1000
+    },
+    "wwwfb": {
+      "text": "Something about this group",
+      "optional": true,
+      "timeout": 1000
+    }
+  },
+  "group.reason.nudity_sexual": {
+    "mfb": {
+      "ariaLabel": "Nudity or sexual activity"
+    },
+    "wwwfb": {
+      "text": "Nudity or sexual activity"
+    }
+  },
+  "group.reason.nudity_sexual.adult_nudity": {
+    "mfb": {
+      "ariaLabel": "Adult nudity or sexual activity"
+    },
+    "wwwfb": {
+      "text": "Adult nudity or sexual activity"
+    }
+  },
+  "group.reason.nudity_sexual.sharing_private_images": {
+    "mfb": {
+      "ariaLabel": "Sharing private or sexual images"
+    },
+    "wwwfb": {
+      "text": "Sharing private or sexual images"
+    }
+  },
+  "group.reason.nudity_sexual.threatening_to_share": {
+    "mfb": {
+      "ariaLabel": "Someone is threatening to share private or sexual images"
+    },
+    "wwwfb": {
+      "text": "Someone is threatening to share private or sexual images"
+    }
+  },
+  "group.reason.nudity_sexual.images_shared": {
+    "mfb": {
+      "ariaLabel": "The private or sexual images have been shared"
+    },
+    "wwwfb": {
+      "text": "The private or sexual images have been shared"
+    }
+  },
+  "group.reason.nudity_sexual.under_18_yes": {
+    "mfb": {
+      "ariaLabel": "Yes"
+    },
+    "wwwfb": {
+      "text": "Yes"
+    }
+  },
+  "group.reason.bullying_harassment": {
+    "mfb": {
+      "ariaLabel": "Bullying or harassment"
+    },
+    "wwwfb": {
+      "text": "Bullying or harassment"
+    }
+  },
+  "group.reason.bullying_harassment.bullying_or_unwanted_contact": {
+    "mfb": {
+      "ariaLabel": "Bullying or unwanted contact"
+    },
+    "wwwfb": {
+      "text": "Bullying or unwanted contact"
+    }
+  },
+  "group.reason.bullying_harassment.i_dont_know_them": {
+    "mfb": {
+      "ariaLabel": "I don’t know them"
+    },
+    "wwwfb": {
+      "text": "I don’t know them"
+    }
+  },
+  "group.reason.bullying_harassment.under_18_yes": {
+    "mfb": {
+      "ariaLabel": "Yes"
+    },
+    "wwwfb": {
+      "text": "Yes"
+    }
+  },
+  "group.reason.suicide_self_injury": {
+    "mfb": {
+      "ariaLabel": "Suicide, self-injury or eating disorders"
+    },
+    "wwwfb": {
+      "text": "Suicide, self-injury or eating disorders"
+    }
+  },
+  "group.reason.suicide_self_injury.suicide_or_self_injury": {
+    "mfb": {
+      "ariaLabel": "Suicide or self-injury"
+    },
+    "wwwfb": {
+      "text": "Suicide or self-injury"
+    }
+  },
+  "group.reason.suicide_self_injury.under_18_yes": {
+    "mfb": {
+      "ariaLabel": "Yes"
+    },
+    "wwwfb": {
+      "text": "Yes"
+    }
+  },
+  "group.reason.violence_hate": {
+    "mfb": {
+      "ariaLabel": "Violence, hate or exploitation"
+    },
+    "wwwfb": {
+      "text": "Violence, hate or exploitation"
+    }
+  },
+  "group.reason.violence_hate.credible_threat": {
+    "mfb": {
+      "ariaLabel": "Credible threat to safety"
+    },
+    "wwwfb": {
+      "text": "Credible threat to safety"
+    }
+  },
+  "group.reason.restricted_items": {
+    "mfb": {
+      "ariaLabel": "Selling or promoting restricted items"
+    },
+    "wwwfb": {
+      "text": "Selling or promoting restricted items"
+    }
+  },
+  "group.reason.restricted_items.drugs": {
+    "mfb": {
+      "ariaLabel": "Drugs"
+    },
+    "wwwfb": {
+      "text": "Drugs"
+    }
+  },
+  "group.reason.restricted_items.drugs.other_drugs": {
+    "mfb": {
+      "ariaLabel": "Other drugs"
+    },
+    "wwwfb": {
+      "text": "Other drugs"
+    }
+  },
+  "group.reason.restricted_items.weapons": {
+    "mfb": {
+      "ariaLabel": "Weapons"
+    },
+    "wwwfb": {
+      "text": "Weapons"
+    }
+  },
+  "group.reason.restricted_items.alcohol": {
+    "mfb": {
+      "ariaLabel": "Alcohol"
+    },
+    "wwwfb": {
+      "text": "Alcohol"
+    }
+  },
+  "group.reason.scam_impersonation": {
+    "mfb": {
+      "ariaLabel": "Scam, fraud or impersonation"
+    },
+    "wwwfb": {
+      "text": "Scam, fraud or impersonation"
+    }
+  },
+  "group.reason.scam_impersonation.fraud_or_scam": {
+    "mfb": {
+      "ariaLabel": "Fraud or scam"
+    },
+    "wwwfb": {
+      "text": "Fraud or scam"
+    }
+  },
+  "group.reason.scam_impersonation.financial_identity": {
+    "mfb": {
+      "ariaLabel": "Financial or identity scam"
+    },
+    "wwwfb": {
+      "text": "Financial or identity scam"
+    }
+  },
+  "group.reason.spam": {
+    "mfb": {
+      "ariaLabel": "Spam"
+    },
+    "wwwfb": {
+      "text": "Spam"
+    }
+  },
+  "group.reason.false_information": {
+    "mfb": {
+      "ariaLabel": "False information"
+    },
+    "wwwfb": {
+      "text": "False information"
+    }
+  },
+  "group.reason.intellectual_property": {
+    "mfb": {
+      "ariaLabel": "Intellectual property"
+    },
+    "wwwfb": {
+      "text": "Intellectual property"
+    }
+  },
+  "draft.self_harm.eating_disorder": {
+    "mfb": {
+      "ariaLabel": "Eating disorder"
+    },
+    "wwwfb": {
+      "text": "Eating disorder"
+    }
+  },
+  "draft.scam_and_false_info.pretending_to_be_business": {
+    "mfb": {
+      "ariaLabel": "Pretending to be a business"
+    },
+    "wwwfb": {
+      "text": "Pretending to be a business"
+    }
+  },
+  "draft.safety_and_abuse.i_dont_know_them": {
+    "mfb": {
+      "ariaLabel": "I don’t know them"
+    },
+    "wwwfb": {
+      "text": "I don’t know them"
+    }
+  },
+  "draft.safety_and_abuse.a_friend": {
+    "mfb": {
+      "ariaLabel": "A friend"
+    },
+    "wwwfb": {
+      "text": "A friend"
+    }
+  },
+  "draft.safety_and_abuse.me": {
+    "mfb": {
+      "ariaLabel": "Me"
+    },
+    "wwwfb": {
+      "text": "Me"
+    }
+  },
+  "post.see_options": {
+    "mfb": {
+      "ariaLabel": "Actions for this post",
+      "timeout": 8000,
+      "scrollOnSearch": true
+    },
+    "wwwfb": {
+      "selector": "div[aria-label='Actions for this post'][aria-haspopup='menu']",
+      "verifySelector": "div[aria-label='Actions for this post'][aria-expanded='true']",
+      "waitAfter": 300,
+      "timeout": 8000,
+      "scrollOnSearch": true
+    }
+  },
+  "post.report_post": {
+    "mfb": {
+      "ariaLabel": "Report post",
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Report post",
+      "maxClickRetries": 5,
+      "timeout": 8000
+    }
+  },
+  "group_post.see_options": {
+    "mfb": {
+      "ariaLabel": "Actions for this post",
+      "timeout": 8000,
+      "scrollOnSearch": true
+    },
+    "wwwfb": {
+      "selector": "div[aria-label='Actions for this post'][aria-haspopup='menu']",
+      "verifySelector": "div[aria-label='Actions for this post'][aria-expanded='true']",
+      "waitAfter": 500,
+      "timeout": 8000,
+      "scrollOnSearch": true
+    }
+  },
+  "group_post.report_post": {
+    "mfb": {
+      "ariaLabel": "Report post",
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Report post",
+      "maxClickRetries": 5,
+      "timeout": 8000
+    }
+  },
+  "post.undo": {
+    "mfb": {
+      "ariaLabel": "Undo",
+      "optional": true,
+      "timeout": 3000
+    },
+    "wwwfb": {
+      "ariaLabel": "Undo",
+      "optional": true,
+      "timeout": 3000
+    }
+  },
+  "ig.see_options": {
+    "mfb": {
+      "selector": "svg[aria-label='Options']",
+      "clickParentSelector": "[role='button']",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "selector": "svg[aria-label='Options']",
+      "clickParentSelector": "[role='button']",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.report": {
+    "mfb": {
+      "text": "Report",
+      "waitAfter": 800,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Report",
+      "waitAfter": 800,
+      "timeout": 5000
+    }
+  },
+  "ig.report_account": {
+    "mfb": {
+      "text": "Report Account",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Report Account",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.pretending_to_be": {
+    "mfb": {
+      "text": "It’s pretending to be someone else",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "It’s pretending to be someone else",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.pretending.me": {
+    "mfb": {
+      "text": "Me",
+      "waitAfter": 400,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Me",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "ig.pretending.celebrity": {
+    "mfb": {
+      "text": "A celebrity or public figure",
+      "waitAfter": 400,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "A celebrity or public figure",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "ig.submit_report": {
+    "mfb": {
+      "text": "Submit report",
+      "waitAfter": 2000,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Submit report",
+      "waitAfter": 2000,
+      "timeout": 8000
+    }
+  },
+  "ig.search_input": {
+    "mfb": {
+      "selector": "input[type='search']",
+      "inputValue": null,
+      "pressEnter": false,
+      "waitAfter": 2000,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "selector": "input[type='search']",
+      "inputValue": null,
+      "pressEnter": false,
+      "waitAfter": 2000,
+      "timeout": 5000
+    }
+  },
+  "ig.search_pick": {
+    "mfb": {
+      "text": "Next",
+      "waitAfter": 1000,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Next",
+      "waitAfter": 1000,
+      "timeout": 8000
+    }
+  },
+  "ig.close": {
+    "mfb": {
+      "text": "Close",
+      "waitAfter": 500,
+      "timeout": 8000
+    },
+    "wwwfb": {
+      "text": "Close",
+      "waitAfter": 500,
+      "timeout": 8000
+    }
+  },
+  "ig.posting_content": {
+    "mfb": {
+      "text": "It’s posting content that shouldn’t be on Instagram",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "It’s posting content that shouldn’t be on Instagram",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.minimum_age": {
+    "mfb": {
+      "text": "They may be under the minimum age",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "They may be under the minimum age",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.spam": {
+    "mfb": {
+      "text": "It’s spam",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "It’s spam",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.nudity": {
+    "mfb": {
+      "text": "Nudity or sexual activity",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Nudity or sexual activity",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.scam": {
+    "mfb": {
+      "text": "Scam or fraud",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Scam or fraud",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.violence": {
+    "mfb": {
+      "text": "Violence, hate or exploitation",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Violence, hate or exploitation",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.false_info": {
+    "mfb": {
+      "text": "False information",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "False information",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.bullying": {
+    "mfb": {
+      "text": "Bullying or unwanted contact",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Bullying or unwanted contact",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.bully_harass": {
+    "mfb": {
+      "text": "Bullying or harassment",
+      "waitAfter": 600,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Bullying or harassment",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.me": {
+    "mfb": {
+      "text": "Me",
+      "waitAfter": 400,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "Me",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.no": {
+    "mfb": {
+      "text": "No",
+      "waitAfter": 400,
+      "timeout": 5000
+    },
+    "wwwfb": {
+      "text": "No",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "ig.opt.bully_target": {
+    "mfb": {
+      "text": "I don’t know them",
+      "waitAfter": 400,
+      "timeout": 5000,
+      "__igTarget": true
+    },
+    "wwwfb": {
+      "text": "I don’t know them",
+      "waitAfter": 400,
+      "timeout": 5000,
+      "__igTarget": true
+    }
+  },
+  "tt.see_options": {
+    "tiktok": {
+      "selector": "button[data-e2e=user-more]",
+      "waitAfter": 1200,
+      "timeout": 5000
+    }
+  },
+  "tt.report": {
+    "tiktok": {
+      "text": "Report",
+      "waitAfter": 1000,
+      "timeout": 8000
+    }
+  },
+  "tt.report_account": {
+    "tiktok": {
+      "text": "Report account",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.pretending": {
+    "tiktok": {
+      "text": "Pretending to Be Someone",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.pretending.me": {
+    "tiktok": {
+      "text": "Me",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "tt.pretending.celebrity": {
+    "tiktok": {
+      "text": "Celebrity",
+      "waitAfter": 400,
+      "timeout": 5000
+    }
+  },
+  "tt.search_input": {
+    "tiktok": {
+      "selector": "input[class*=InputUser]",
+      "inputValue": null,
+      "pressEnter": false,
+      "waitAfter": 2000,
+      "timeout": 5000
+    }
+  },
+  "tt.underage": {
+    "tiktok": {
+      "text": "User could be under 13 years old",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.profile_info": {
+    "tiktok": {
+      "text": "Inappropriate Profile Info",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.other": {
+    "tiktok": {
+      "text": "Something else",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.violence": {
+    "tiktok": {
+      "text": "Violence, abuse, and criminal exploitation",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.nudity": {
+    "tiktok": {
+      "text": "Nudity and sexual content",
+      "waitAfter": 600,
+      "timeout": 5000
+    }
+  },
+  "tt.submit": {
+    "tiktok": {
+      "text": "Submit",
+      "waitAfter": 2000,
+      "timeout": 8000
+    }
+  },
+  "tt.done": {
+    "tiktok": {
+      "text": "Done",
+      "waitAfter": 1500,
+      "optional": true,
+      "timeout": 5000
+    }
+  },
+  "tt.search_pick_first": {
+    "tiktok": {
+      "selector": "li[class*=LiUser]",
+      "specialClick": "menuRow",
+      "waitAfter": 800,
+      "timeout": 5000
+    }
+  }
+}

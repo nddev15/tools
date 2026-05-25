@@ -1,0 +1,86 @@
+﻿{
+  "id": "4",
+  "name": "PROFILE: Hàng cấm (Alcohol) + Lừa đảo",
+  "description": "Report hàng cấm cụ thể là Alcohol (không có trong các process khác) và lừa đảo/scam.",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "profile.reason.selling_restricted_items"
+    },
+    {
+      "$ref": "profile.subreason.alcohol"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "profile.report_profile"
+    },
+    {
+      "$ref": "profile.about_profile"
+    },
+    {
+      "$ref": "profile.reason.scam_false_info"
+    },
+    {
+      "$ref": "profile.subreason.fraud_or_scam"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ],
+  "group": "Profile"
+}

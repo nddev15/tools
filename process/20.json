@@ -1,0 +1,96 @@
+﻿{
+  "id": "20",
+  "name": "GROUP: Nội dung người lớn & Hàng cấm",
+  "description": "Report group nội dung người lớn, bán hàng cấm",
+  "target": "group",
+  "group": "Group",
+  "steps": [
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.nudity_sexual"
+    },
+    {
+      "$ref": "group.reason.nudity_sexual.adult_nudity"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "group.see_options"
+    },
+    {
+      "$ref": "group.report_group"
+    },
+    {
+      "$ref": "group.about_group"
+    },
+    {
+      "$ref": "group.reason.restricted_items"
+    },
+    {
+      "$ref": "group.reason.restricted_items.drugs"
+    },
+    {
+      "$ref": "group.reason.restricted_items.drugs.other_drugs"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    },
+    {
+      "$ref": "tool.done",
+      "mfb": {
+        "timeout": 5000
+      },
+      "wwwfb": {
+        "timeout": 5000
+      }
+    }
+  ]
+}

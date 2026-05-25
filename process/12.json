@@ -1,0 +1,96 @@
+﻿{
+  "id": "12",
+  "name": "PAGE: Bạo lực & Thù ghét",
+  "description": "Report fanpage bạo lực, thù ghét, kích động, khủng bố",
+  "target": "page",
+  "steps": [
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.credible_threat_to_safety"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.seems_like_terrorism"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.see_options"
+    },
+    {
+      "$ref": "page.report_page"
+    },
+    {
+      "$ref": "page.about_page"
+    },
+    {
+      "$ref": "draft.violence_hate.violent_hateful_or_disturbing_content"
+    },
+    {
+      "$ref": "draft.violence_hate.calling_for_violence"
+    },
+    {
+      "$ref": "tool.submit",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.next",
+      "mfb": { "timeout": 5000 },
+      "wwwfb": { "timeout": 5000 }
+    },
+    {
+      "$ref": "tool.done",
+      "wwwfb": { "timeout": 5000 }
+    }
+  ],
+  "group": "Page"
+}

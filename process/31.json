@@ -1,0 +1,29 @@
+﻿{
+  "id": "31",
+  "name": "Instagram: Giả mạo (Me)",
+  "description": "Report tài khoản Instagram đang giả mạo bạn. ⚠️ Instagram phải dùng ngôn ngữ English",
+  "group": "Instagram",
+  "steps": [
+    {
+      "$ref": "ig.see_options"
+    },
+    {
+      "$ref": "ig.report"
+    },
+    {
+      "$ref": "ig.report_account"
+    },
+    {
+      "$ref": "ig.pretending_to_be"
+    },
+    {
+      "$ref": "ig.pretending.me"
+    },
+    {
+      "$ref": "ig.submit_report"
+    },
+    {
+      "$ref": "ig.close"
+    }
+  ]
+}
